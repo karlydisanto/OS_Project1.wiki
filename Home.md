@@ -1,3 +1,4 @@
+![](https://www.google.com/search?q=computer+clipart&tbm=isch&ved=2ahUKEwii3_LWwsbsAhULJd8KHY1dBlgQ2-cCegQIABAA&oq=computer+cl&gs_lcp=CgNpbWcQARgAMgUIABCxAzICCAAyAggAMgIIADICCAAyAggAMgIIADICCAAyAggAMgIIADoECAAQQzoHCAAQsQMQQ1CkJVjoLWDHNGgAcAB4AIABYIgBigaSAQIxMZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=ipmQX6LyKovK_AaNu5nABQ&bih=958&biw=1920&client=firefox-b-1-e#imgrc=KbY3jaAS4-ZczM)
 # Operating Systems Project 1
 ### Created by: Karly DiSanto and Alex Giaquinto
 
