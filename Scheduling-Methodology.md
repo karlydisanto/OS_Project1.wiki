@@ -2,7 +2,7 @@
 ### Goal: <br/>
 Our goal for choosing these algorithms is to minimize total turnaround time. In other words, we want to minimize the total amount of time it takes for all the processes to complete.
 
-## First In First Out (FIFO)v
+## First In First Out (FIFO)
 The FIFO method allows for the first processes that enter the ready queue to be scheduled and executed first. We chose this methodology first because it is the most simple scheduling algorithm. Therefore, it will serve as a good base method as we demonstrate a more complex algorithm. 
 
 
