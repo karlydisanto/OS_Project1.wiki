@@ -11,4 +11,10 @@ We ultimately chose this method first because it is the most simple scheduling a
 
 
 ## Shortest Job First (SJF)
-The SJF method calls for the shortest process in the ready queue to be executed first. If there is only a single job in the queue, then that one will be allocated on the CPU until a shorter process enters. As more processes enter, the shortest one will always be executed first. We chose to complete this algorithm because it is ultimately the most optimal. In other words, the average turnaround time and the average wait time are the shortest. 
+The SJF method calls for the shortest process in the ready queue to be executed first. If there is only a single job in the queue, then that one will be allocated on the CPU until a shorter process enters. As more processes enter, the shortest one will always be executed first. <br/>
+
+Unlike the FIFO method, a benefit of the SJF algorithm is that it will always aim to produce the shortest turnaround time. This means that the shortest process will always be favored. <br/>
+
+However a drawback of using the SJF algorithm is starvation can occur. Starvation is when a process is continuously denied the resources to complete its job. This can happen in the SJF method because as more processes enter the ready queue, if they are shorter than the process already on the CPU priority will be given to that new process. Therefore, not all process will ever be complete. 
+
+However, we chose to complete this algorithm because it is ultimately the most optimal. In other words, the average turnaround time and the average wait time are the shortest. 
