@@ -4,5 +4,4 @@ PIECES OF FUNCTIONALITY
 CODE ORGANIZATION
 USE UML DIAGRAMS
 
-
-![](https://github.com/karlydisanto/OS_Project1/blob/main/FIFO%20UML.png)
+![](https://github.com/karlydisanto/OS_Project1/blob/main/FIFO%20UML2.png)
