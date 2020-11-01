@@ -6,8 +6,12 @@ For this project we had to create 4 processors that will schedule 40 processes i
 
 
 DETAILED EXPLANATION OF SIMULATOR AND HOW IT WORKS.
+
 DISCUSS MAJOR DATA STORAGE COMPONENTS (queue of processes)
+
 PIECES OF FUNCTIONALITY 
+
 CODE ORGANIZATION (4 processor objects, stuff the processes into the processor in the correct order)
+
 USE UML DIAGRAMS (4 processor objects, main calls FIFO and SFJ)
 
