@@ -11,3 +11,11 @@ Throughout our attempt of creating this simulator, we have gathered lots of data
 - We used the seed value of 5 and the following processes were generated with the service times and memory capacity
 
 ![Image of Seed Answers](https://github.com/karlydisanto/OS_Project1/blob/main/seedAnswers.png)
+
+## Complications
+Undergoing the creation of our simulator, we ran into various errors resulting in lack of data. 
+
+Both of our algorithms compiled completely and were called from the main, where they were provided with the correct data in order to run, however, the outputs ceased to print to the terminal. In addition, we tried printing the outputs of our algorithms to a file, but that did not seem to solve our problem. 
+
+As a result, we lack the specific times for both algorithms.
+
