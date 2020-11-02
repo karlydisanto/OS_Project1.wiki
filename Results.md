@@ -9,3 +9,5 @@ Throughout our attempt of creating this simulator, we have gathered lots of data
 - For SJF, we had to create a priority queue in order to make sure that the processes were scheduled in the correct order. At the top of the priority queue would be the processes with the shorter service time
 
 - We used the seed value of 5 and the following processes were generated with the service times and memory capacity
+
+![Image of Seed Answers](https://github.com/karlydisanto/OS_Project1/blob/main/seedAnswers.png)
