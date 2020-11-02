@@ -1,6 +1,11 @@
-AVERAGE TURNAROUND TIME <br/>
-AVERAGE WAIT TIME <br/>
-TOTAL TURNAROUND TIME 
-STATS OF THE 4O PROCESSES (AVG SERVICE TIME AND MEMORY REQUIREMENTS) <br/>
-OTHER INTERESTING STATS  <br/>
-THE SEED VALUES <br/>
+Throughout our attempt of creating this simulator, we have gathered lots of data. Using our knowledge from class and other outside knowledge the results we expected our simulator to have are as follows:
+
+- The average turnaround time FIFO > The average turnaround time SFJ
+
+- The average waiting time FIFO > The average waiting time SJF
+
+- The ordering for FIFO is just simply taking the process at the front of the queue and scheduling it to the next processor in which it can fit, depending on the scenario
+
+- For SJF, we had to create a priority queue in order to make sure that the processes were scheduled in the correct order. At the top of the priority queue would be the processes with the shorter service time
+
+- We used the seed value of 5 and the following processes were generated with the service times and memory capacity
