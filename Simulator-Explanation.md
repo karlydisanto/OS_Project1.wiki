@@ -9,9 +9,5 @@ In order for our simulator to work, we decided to create a struct called process
 When running the different algorithms correctly, the processes must be stuffed into the processors in the correct order. For example, when completing FIFO, we must make sure that the front of the queue is the next process to be scheduled. For SJF, we must make sure that the next process to be scheduled is the one with the smallest service time. Keeping this in mind, we also need to have another check that the process being scheduled fits into the processor by looking at the memory requirements of each.
 
 
-DETAILED EXPLANATION OF SIMULATOR AND HOW IT WORKS.
 
-PIECES OF FUNCTIONALITY 
-
-USE UML DIAGRAMS (4 processor objects, main calls FIFO and SFJ)
 
